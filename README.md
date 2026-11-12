@@ -1,11 +1,5 @@
 <p align="center">
   <img
-    src="https://img.shields.io/badge/cuda-out_of_memory-6366f1?style=flat&amp;labelColor=555555"
-    alt="CUDA: out of memory"
-    height="20"
-  >
-  &nbsp;
-  <img
     src="https://komarev.com/ghpvc/?username=Michael-RDEV&amp;label=profile+views&amp;color=6366f1&amp;style=flat"
     alt="Profile views"
     height="20"
