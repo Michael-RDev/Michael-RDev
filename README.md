@@ -78,7 +78,7 @@
 
 <br>
 
-<h3 align="center">previously interned at</h3>
+<h3 align="center">i've worked at </h3>
 
 <p align="center">
   <a href="https://www.lockheedmartin.com/">
