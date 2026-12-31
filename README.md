@@ -81,6 +81,15 @@
 <h3 align="center">i've worked at </h3>
 
 <p align="center">
+  <a href="https://www.nasa.gov/">
+    <img
+      src="assets/logos/nasa.png"
+      alt="NASA"
+      width="95"
+      height="80"
+    >
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.lockheedmartin.com/">
     <picture>
       <source
