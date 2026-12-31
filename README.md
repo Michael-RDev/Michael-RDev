@@ -108,25 +108,6 @@
       >
     </picture>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://www.softcomputer.com/">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="assets/experience/scc-soft-computer-dark.svg"
-      >
-      <source
-        media="(prefers-color-scheme: light)"
-        srcset="assets/experience/scc-soft-computer-light.svg"
-      >
-      <img
-        src="assets/experience/scc-soft-computer-light.svg"
-        alt="SCC Soft Computer"
-        width="200"
-        height="80"
-      >
-    </picture>
-  </a>
 </p>
 
 <br>
