@@ -83,10 +83,10 @@
 <p align="center">
   <a href="https://www.nasa.gov/">
     <img
-      src="assets/logos/nasa.png"
+      src="assets/logos/nasa.svg"
       alt="NASA"
-      width="95"
-      height="80"
+      width="144"
+      align="middle"
     >
   </a>
   &nbsp;&nbsp;
@@ -105,6 +105,7 @@
         alt="Lockheed Martin"
         width="300"
         height="80"
+        align="middle"
       >
     </picture>
   </a>
